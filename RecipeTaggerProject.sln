@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeTagger", "RecipeTagge
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeTagger.Tests", "RecipeTagger.Tests\RecipeTagger.Tests.csproj", "{130552F1-FFCB-4B01-B63C-7ED5FDD8CC48}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeTaggerCLI", "RecipeTaggerCLI\RecipeTaggerCLI.csproj", "{B6390775-CB80-4BE7-896E-9EF65CFDE98E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -41,6 +43,18 @@ Global
 		{130552F1-FFCB-4B01-B63C-7ED5FDD8CC48}.Release|x64.Build.0 = Release|Any CPU
 		{130552F1-FFCB-4B01-B63C-7ED5FDD8CC48}.Release|x86.ActiveCfg = Release|Any CPU
 		{130552F1-FFCB-4B01-B63C-7ED5FDD8CC48}.Release|x86.Build.0 = Release|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Debug|x64.Build.0 = Debug|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Debug|x86.Build.0 = Debug|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Release|x64.ActiveCfg = Release|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Release|x64.Build.0 = Release|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Release|x86.ActiveCfg = Release|Any CPU
+		{B6390775-CB80-4BE7-896E-9EF65CFDE98E}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

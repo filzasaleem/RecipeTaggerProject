@@ -18,7 +18,6 @@ public class RecipeTagger
         {
             var tag = _rules.Where(rule => rule.Matches(recipe))
                             .Select(rule => rule.GenerateTag())
-                            .DistinctBy(t => t.Name)
                             .ToList();
             recipe.Tags = tag;
             TaggedRecipes.Add(recipe);

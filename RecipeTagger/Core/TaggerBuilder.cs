@@ -6,6 +6,12 @@ public class TaggerBuilder
 {
 
     private List<ITagRule> _rules;
+
+    public TaggerBuilder()
+    {
+        _rules = new List<ITagRule>();
+    }
+
     public  TaggerBuilder AddDefaultRules()
     {
         _rules.Add(new VegetarianRule());

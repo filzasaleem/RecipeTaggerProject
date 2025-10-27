@@ -15,7 +15,8 @@ public class NonVegRule : ITagRule
 
     public bool Matches(Recipe recipe)
     {
-        var hasMeat = recipe.Ingredients.Any(ingredient => ingredient.ToLower() == "meat");
+        string[] nonVegIng = { "chicken", "lab", "fish", "pork", "meat" };
+        var hasMeat = recipe.Ingredients.Any(i => nonVegIng.Contains(i.ToLower()));
         return hasMeat;
     }
 
